@@ -9,8 +9,8 @@ upload this folder as-is.
 2. Name it `iris-flower-report`, set visibility **Public**, leave "Add a README file" unchecked,
    then **Create repository**.
 3. On the empty repository page, click **"uploading an existing file"**.
-4. Drag **every file and folder in this directory** in — `index.html`, `assets/`, `downloads/`,
-   `favicon.svg`, `.nojekyll`.
+4. Drag **every file and folder in this directory** in — `index.html`, `spam.html`, `assets/`,
+   `downloads/`, `favicon.svg`.
 5. Click **Commit changes**.
 6. Go to **Settings → Pages**. Under **Build and deployment → Source**, choose **Deploy from a branch**,
    set **Branch** to `main` and **Folder** to `/ (root)`, then **Save**.
@@ -35,7 +35,10 @@ The fresh files land in `site/`. Upload that folder again.
 
 ## Contents
 
-- `index.html` — the page
+- `index.html` — the Iris report (Task 1)
+- `spam.html` — the spam detector report (Task 2)
 - `assets/` — the compiled stylesheet and script
-- `downloads/` — the executed notebook, README, requirements, and the submission ZIP
-- `favicon.svg`, `.nojekyll`
+- `downloads/` — the executed notebooks, READMEs, requirements, dataset, and the submission ZIPs
+- `favicon.svg`
+- `.nojekyll` — optional, and hidden by most file managers. This site has no file or folder whose
+  name starts with `_`, so GitHub Pages works fine without it. Skip it if you cannot see it.
