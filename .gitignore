@@ -1,4 +1,12 @@
+# macOS and Windows files
+.DS_Store
+Thumbs.db
+
+# Temporary notebook and Python files
 .ipynb_checkpoints/
 __pycache__/
-*.pyc
-.DS_Store
+*.py[cod]
+
+# Local dependencies and logs
+node_modules/
+*.log
