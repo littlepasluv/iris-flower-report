@@ -10,7 +10,7 @@ upload this folder as-is.
    then **Create repository**.
 3. On the empty repository page, click **"uploading an existing file"**.
 4. Drag **every file and folder in this directory** in — `index.html`, `spam.html`, `digits.html`,
-   `movies.html`, `assets/`, `downloads/`, `favicon.svg`.
+   `movies.html`, `deploy.html`, `assets/`, `downloads/`, `favicon.svg`.
 5. Click **Commit changes**.
 6. Go to **Settings → Pages**. Under **Build and deployment → Source**, choose **Deploy from a branch**,
    set **Branch** to `main` and **Folder** to `/ (root)`, then **Save**.
@@ -20,8 +20,8 @@ upload this folder as-is.
 ## Update an existing GitHub Pages repository
 
 Upload the new files over the existing ones in `iris-flower-report`, including the complete `assets/`
-and `downloads/` folders. Commit the changes; GitHub Pages rebuilds automatically. The new movie report
-is `https://littlepasluv.github.io/iris-flower-report/movies.html`.
+and `downloads/` folders. Commit the changes; GitHub Pages rebuilds automatically. The new deployment report
+is `https://littlepasluv.github.io/iris-flower-report/deploy.html`.
 
 ## Deploy to Netlify (no repository needed)
 
@@ -45,8 +45,9 @@ The fresh files land in `site/`. Upload that folder again.
 - `spam.html` — the spam detector report (Task 2)
 - `digits.html` — the handwritten digit recognition report (Task 3)
 - `movies.html` — the movie recommendation report (Task 4)
+- `deploy.html` — the spam detector web app and model card report (Task 5)
 - `assets/` — the compiled stylesheets and scripts
-- `downloads/` — the executed notebooks, READMEs, requirements, datasets, plots and submission ZIPs
+- `downloads/` — the executed notebooks, READMEs, requirements, datasets, plots, app code and submission ZIPs
 - `favicon.svg`
 - `.nojekyll` — optional, and hidden by most file managers. This site has no file or folder whose
   name starts with `_`, so GitHub Pages works fine without it. Skip it if you cannot see it.
